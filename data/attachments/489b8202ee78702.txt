@@ -1,0 +1,392 @@
+2026-04-29T10:38:41.681Z [INFO] LoginPage initialized with baseURL: https://coacs-midatabank-test-windows.bbsystemstest.com/account/login
+2026-04-29T10:38:41.683Z [INFO] DashboardPage initialized successfully
+2026-04-29T10:38:41.686Z [INFO] InputTabPage initialized successfully
+2026-04-29T10:38:41.689Z [INFO] AnswerTabPage initialized successfully
+2026-04-29T10:38:41.691Z [INFO] 📝 Answer text from dataset: "This is answer"
+2026-04-29T10:38:41.694Z [INFO] 📝 Answer route note from dataset: "This is route note"
+2026-04-29T10:38:41.697Z [INFO] CompletionTabPage initialized successfully
+2026-04-29T10:38:41.698Z [INFO] 📝 Expected success message: "Enquiry Completed"
+2026-04-29T10:38:41.701Z [INFO] ADRCompletionTabPage initialized successfully
+2026-04-29T10:38:41.703Z [INFO] Base URL: https://coacs-midatabank-test-windows.bbsystemstest.com/account/login
+2026-04-29T10:38:41.706Z [INFO] LoginPage initialized with baseURL: https://coacs-midatabank-test-windows.bbsystemstest.com/account/login
+2026-04-29T10:38:41.708Z [INFO] EnquiryListPage initialized successfully
+2026-04-29T10:38:41.712Z [INFO] KeyTablePage initialized
+2026-04-29T10:38:41.714Z [INFO] ProfilePage initialised
+2026-04-29T10:38:41.717Z [INFO] LoginPage initialized with baseURL: https://coacs-midatabank-test-windows.bbsystemstest.com/account/login
+2026-04-29T10:38:41.719Z [INFO] Navigating to: https://coacs-midatabank-test-windows.bbsystemstest.com/account/login
+2026-04-29T10:38:46.500Z [INFO] ✅ Login page loaded successfully
+2026-04-29T10:38:47.020Z [INFO] Logging in as: swagh@delaplex.com
+2026-04-29T10:38:47.076Z [INFO] ✅ Found username using selector: input[name="email"]
+2026-04-29T10:38:47.160Z [INFO] ✅ username field filled
+2026-04-29T10:38:47.186Z [INFO] ✅ Found password using selector: input[name="password"]
+2026-04-29T10:38:47.273Z [INFO] ✅ password field filled
+2026-04-29T10:38:47.309Z [INFO] ✅ Found login button using selector: button[type="submit"]
+2026-04-29T10:38:47.432Z [INFO] ✅ Login button clicked
+2026-04-29T10:38:47.437Z [INFO] Checking for session error message...
+2026-04-29T10:38:50.334Z [INFO] Navigation detected - login successful without session error
+2026-04-29T10:38:50.344Z [INFO] ✅ Login submitted, no session conflicts detected
+2026-04-29T10:38:50.351Z [INFO] DashboardPage initialized successfully
+2026-04-29T10:38:50.359Z [INFO] Getting welcome text from dashboard...
+2026-04-29T10:38:50.751Z [INFO] Welcome text retrieved: "Improvements applied. More enhancements underway."
+2026-04-29T10:38:51.351Z [INFO] Cookies banner is visible, accepting cookies...
+2026-04-29T10:38:51.710Z [INFO] ✅ Cookies accepted successfully.
+2026-04-29T10:38:51.717Z [INFO] KeyTablePage initialized
+2026-04-29T10:38:51.724Z [INFO] 🔹 Navigating to Key Tables tab
+2026-04-29T10:38:51.858Z [INFO] ✅ Clicked KeyTables locator
+2026-04-29T10:38:52.120Z [INFO] ✅ Keywords section is visible
+2026-04-29T10:38:52.389Z [INFO] 🔹 Navigating to Key Tables tab
+2026-04-29T10:38:52.473Z [INFO] ✅ Clicked KeyTables locator
+2026-04-29T10:38:52.666Z [INFO] ✅ Organisations section is visible
+2026-04-29T10:38:52.670Z [INFO] 🔹 Clicking OrganisationsAdd button
+2026-04-29T10:38:52.947Z [INFO] ✅ Organisations form is visible
+2026-04-29T10:38:53.052Z [INFO] ✅ Organisation details filled with: Organisation 1777459132950 fm
+2026-04-29T10:38:53.693Z [INFO] ✅ Organisation address filled
+2026-04-29T10:38:53.765Z [INFO] ✅ Organisation town filled
+2026-04-29T10:38:53.849Z [INFO] ✅ Organisation county filled
+2026-04-29T10:38:53.924Z [INFO] ✅ Organisation postcode filled
+2026-04-29T10:38:54.006Z [INFO] ✅ Organisation country filled
+2026-04-29T10:38:54.080Z [INFO] ✅ Organisation phone 1 filled
+2026-04-29T10:38:54.168Z [INFO] ✅ Organisation phone 2 filled
+2026-04-29T10:38:54.264Z [INFO] ✅ Organisation other info filled
+2026-04-29T10:38:55.128Z [INFO] ✅ Organisation saved
+2026-04-29T10:38:55.139Z [INFO] 🔹 Navigating to Enquirers tab
+2026-04-29T10:38:55.304Z [INFO] ✅ Clicked KeyTables locator
+2026-04-29T10:38:55.925Z [INFO] ✅ Clicked Enquirers locator
+2026-04-29T10:38:56.436Z [INFO] ✅ Clicked Enquirers Add button
+2026-04-29T10:38:57.165Z [INFO] 📝 Generated salutation: Dr
+2026-04-29T10:38:57.174Z [INFO] 📝 Generated enquirer title: Dr
+2026-04-29T10:38:57.419Z [INFO] ✅ Enquirer title filled with: Dr
+2026-04-29T10:38:57.922Z [INFO] ✅ Enquirer job title selected
+2026-04-29T10:38:58.094Z [INFO] ✅ Enquirer first name filled with: Margaret
+2026-04-29T10:38:58.222Z [INFO] ✅ Enquirer last name filled with: Williams
+2026-04-29T10:38:58.327Z [INFO] ✅ Enquirer email filled with: margaret.williams@example.com
+2026-04-29T10:38:58.421Z [INFO] ✅ Enquirer phone filled
+2026-04-29T10:38:58.500Z [INFO] ✅ Enquirer town filled
+2026-04-29T10:38:58.585Z [INFO] ✅ Enquirer address filled
+2026-04-29T10:38:58.662Z [INFO] ✅ Enquirer postcode filled
+2026-04-29T10:38:59.045Z [INFO] ✅ Enquirer origin filled
+2026-04-29T10:38:59.245Z [INFO] ✅ Enquirer consent checkbox clicked
+2026-04-29T10:39:06.206Z [INFO] ✅ Enquirer organisation selected with: Organisation 1777459132950 fm
+2026-04-29T10:39:08.331Z [INFO] ✅ Enquirer saved
+2026-04-29T10:39:08.338Z [INFO] ✅ Created enquirer: Margaret Williams
+2026-04-29T10:39:08.659Z [INFO] Navigating to enquiry module...
+2026-04-29T10:39:08.718Z [INFO] Enquiry module link is visible
+2026-04-29T10:39:09.976Z [INFO] Enquiry module link clicked
+2026-04-29T10:39:10.205Z [INFO] Navigated to URL: https://coacs-midatabank-test-windows.bbsystemstest.com/app/enquiries
+2026-04-29T10:39:10.215Z [INFO] ✅ Navigation to enquiry module successful
+2026-04-29T10:39:10.475Z [INFO] InputTabPage initialized successfully
+2026-04-29T10:39:10.479Z [INFO] 🚀 Starting new enquiry creation process...
+2026-04-29T10:39:10.484Z [INFO] 📝 Stored enquirer data for later use: Margaret Williams
+2026-04-29T10:39:10.487Z [INFO] 📝 Generated Title: MiDB Title_dlisn9jr
+2026-04-29T10:39:10.490Z [INFO] 📞 Generated Contact Number: 2805
+2026-04-29T10:39:10.493Z [INFO] 🔘 Clicking New Enquiry button...
+2026-04-29T10:39:10.498Z [INFO] 🔄 Starting retry click for New Enquiry Button (max 5 attempts)...
+2026-04-29T10:39:10.501Z [INFO] 🔘 Attempt 1 for New Enquiry Button...
+2026-04-29T10:39:10.547Z [INFO] 👀 Element New Enquiry Button is visible
+2026-04-29T10:39:10.656Z [INFO] ✅ Successfully clicked New Enquiry Button on attempt 1
+2026-04-29T10:39:20.709Z [INFO] 📋 Filling enquiry title...
+2026-04-29T10:39:20.713Z [INFO] 📋 Attempting to fill enquiry title: "MiDB Title_dlisn9jr"
+2026-04-29T10:39:20.716Z [INFO] ⏳ Waiting for loaders to disappear...
+2026-04-29T10:39:21.007Z [INFO] ✅ All loaders have disappeared
+2026-04-29T10:39:21.018Z [INFO] 🔍 Trying to fill title with selector: input[placeholder*="title" i]
+2026-04-29T10:39:21.317Z [INFO] ✅ Successfully filled title: "MiDB Title_dlisn9jr"
+2026-04-29T10:39:21.318Z [INFO] ✅ Title verification successful: "MiDB Title_dlisn9jr"
+2026-04-29T10:39:21.320Z [INFO] 👤 Selecting enquirer...
+2026-04-29T10:39:21.322Z [INFO] 👤 Using full name for search: "Margaret Williams"
+2026-04-29T10:39:21.326Z [INFO] 👤 Searching for enquirer: Margaret Williams
+2026-04-29T10:39:21.328Z [INFO] 🔍 Final search term: "Margaret Williams"
+2026-04-29T10:39:21.331Z [INFO] ⏳ Waiting for loaders to disappear...
+2026-04-29T10:39:21.518Z [INFO] ✅ All loaders have disappeared
+2026-04-29T10:39:21.520Z [INFO] 🔍 Trying to click enquirer dropdown with selector: //input[@placeholder="Select an enquirer"]/following-sibling::button
+2026-04-29T10:39:21.545Z [INFO] ⏳ Waiting for loaders to disappear...
+2026-04-29T10:39:21.710Z [INFO] ✅ All loaders have disappeared
+2026-04-29T10:39:21.803Z [INFO] ✅ Successfully clicked enquirer dropdown with selector: //input[@placeholder="Select an enquirer"]/following-sibling::button
+2026-04-29T10:39:22.412Z [INFO] ✅ Found search input with selector: input[placeholder="Select an enquirer"]
+2026-04-29T10:39:22.885Z [INFO] 📝 Filling enquirer search with FULL NAME: "Margaret Williams"
+2026-04-29T10:39:22.985Z [INFO] ✅ Enquirer search text entered
+2026-04-29T10:39:24.532Z [INFO] 🔍 Trying to select enquirer option with selector: .p-autocomplete-panel .p-autocomplete-item
+2026-04-29T10:39:24.695Z [INFO] ✅ Successfully clicked enquirer option with selector: .p-autocomplete-panel .p-autocomplete-item
+2026-04-29T10:39:24.699Z [INFO] ✅ Enquirer "Margaret Williams" selected successfully
+2026-04-29T10:39:25.736Z [INFO] 📞 Filling contact field with: 2805
+2026-04-29T10:39:25.802Z [INFO] ✅ Contact field filled successfully
+2026-04-29T10:39:25.830Z [INFO] ✅ Contact verification successful: 2805
+2026-04-29T10:39:25.953Z [INFO] 📅 Selecting date...
+2026-04-29T10:39:25.957Z [INFO] 📅 Starting date selection...
+2026-04-29T10:39:26.053Z [INFO] ✅ Calendar input clicked
+2026-04-29T10:39:26.117Z [INFO] ✅ Date picker is visible
+2026-04-29T10:39:26.150Z [INFO] 📅 Today is available and enabled, selecting today
+2026-04-29T10:39:26.261Z [INFO] ✅ Today's date selected successfully
+2026-04-29T10:39:26.263Z [INFO] ⚙️ Selecting complexity...
+2026-04-29T10:39:26.387Z [INFO] ✅ Complexity dropdown clicked
+2026-04-29T10:39:26.577Z [INFO] ✅ Complexity option selected
+2026-04-29T10:39:26.582Z [INFO] 💬 Filling comment field with: "Test Comment"
+2026-04-29T10:39:26.668Z [INFO] ✅ Comment field filled successfully
+2026-04-29T10:39:26.695Z [INFO] ✅ Comment verification successful: "Test Comment"
+2026-04-29T10:39:27.733Z [INFO] ❓ Filling question field with: "What question ?"
+2026-04-29T10:39:27.825Z [INFO] 📝 Filling enquiry question with iframe...
+2026-04-29T10:39:27.854Z [INFO] ✅ Iframe is visible and ready
+2026-04-29T10:39:27.946Z [INFO] ✅ Successfully filled enquiry question: "What question ?"
+2026-04-29T10:39:27.975Z [INFO] ✅ Question verification successful
+2026-04-29T10:39:29.000Z [INFO] 🏷️ Handling keywords section...
+2026-04-29T10:39:29.004Z [INFO] 🏷️ Starting keywords handling...
+2026-04-29T10:39:29.109Z [INFO] 📍 Scrolled to Keywords section
+2026-04-29T10:39:29.208Z [INFO] ✅ Keywords section opened
+2026-04-29T10:39:29.332Z [INFO] 🔘 Clicked Add keyword button
+2026-04-29T10:39:29.334Z [INFO] 🔍 Searching for "abaca"...
+2026-04-29T10:39:29.964Z [INFO] ✅ Search text entered
+2026-04-29T10:39:30.918Z [INFO] ✅ Selected Abacavir from search results
+2026-04-29T10:39:31.036Z [INFO] ✅ First keyword "Abacavir" added successfully
+2026-04-29T10:39:32.203Z [INFO] 🔘 Clicked Add another keyword button
+2026-04-29T10:39:32.208Z [INFO] 🔍 Searching for "parac"...
+2026-04-29T10:39:32.880Z [INFO] ✅ Search text entered
+2026-04-29T10:39:33.888Z [INFO] ✅ Selected Paracetamol from search results
+2026-04-29T10:39:34.033Z [INFO] ✅ Second keyword "Paracetamol" added successfully
+2026-04-29T10:39:34.037Z [INFO] 🧪 Testing duplicate keyword validation...
+2026-04-29T10:39:34.658Z [INFO] 🔍 Attempting to add duplicate "abac"...
+2026-04-29T10:39:36.333Z [INFO] ✅ Keyword already exists validation message is displayed.
+2026-04-29T10:39:36.404Z [INFO] 📝 Validation message: "Selected keyword already exists."
+2026-04-29T10:39:36.409Z [INFO] ✅ Keyword validation assertion passed
+2026-04-29T10:39:36.420Z [INFO] 🔍 Looking for popup cross icon to close validation message...
+2026-04-29T10:39:36.572Z [INFO] ✅ Closed keyword validation popup
+2026-04-29T10:39:37.616Z [INFO] 🗑️ Testing keyword deletion...
+2026-04-29T10:39:37.916Z [INFO] 🔘 Clicked delete button for keyword
+2026-04-29T10:39:38.143Z [INFO] ✅ Confirmed keyword deletion
+2026-04-29T10:39:39.191Z [INFO] 🎉 Keywords handling completed successfully
+2026-04-29T10:39:39.193Z [INFO] 📂 Handling categories section...
+2026-04-29T10:39:39.197Z [INFO] 📂 Starting categories handling...
+2026-04-29T10:39:39.313Z [INFO] ✅ Categories section opened
+2026-04-29T10:39:39.509Z [INFO] 🔘 Clicked Add category button
+2026-04-29T10:39:49.570Z [INFO] ⏳ Waited for category dialog to load
+2026-04-29T10:39:49.575Z [INFO] ⏳ Waiting for loaders to disappear...
+2026-04-29T10:39:49.859Z [INFO] ✅ All loaders have disappeared
+2026-04-29T10:39:50.031Z [INFO] ✅ Selected a category
+2026-04-29T10:39:51.140Z [INFO] 🔄 Attempting to add one more category with multiple selector approaches...
+2026-04-29T10:39:51.144Z [INFO] 🔍 Trying selector 1: .p-tree-node .p-checkbox-box
+2026-04-29T10:39:51.181Z [INFO] 📊 Found 0 elements with this selector
+2026-04-29T10:39:51.186Z [INFO] ⏭️ No elements found, trying next selector
+2026-04-29T10:39:51.189Z [INFO] 🔍 Trying selector 2: //div[contains(@class,"p-treenode-content")]//div[contains(@class,"p-checkbox-box")]
+2026-04-29T10:39:51.235Z [INFO] 📊 Found 57 elements with this selector
+2026-04-29T10:39:51.328Z [INFO] 👁️ Element 1 is visible, attempting to click
+2026-04-29T10:39:51.511Z [INFO] ✅ Successfully clicked additional category checkbox (element 1)
+2026-04-29T10:39:52.738Z [INFO] 💾 Saved categories
+2026-04-29T10:39:52.750Z [INFO] 🗑️ Testing category deletion...
+2026-04-29T10:39:54.956Z [INFO] 🔘 Clicked delete button for category
+2026-04-29T10:39:56.109Z [INFO] ✅ Confirmed category deletion
+2026-04-29T10:39:56.117Z [INFO] 🎉 Categories handling completed successfully
+2026-04-29T10:39:56.119Z [INFO] 🏥 Handling patient section...
+2026-04-29T10:39:56.124Z [INFO] 🏥 Starting patient details handling...
+2026-04-29T10:39:56.128Z [INFO] 👤 Patient First Name: Jerry
+2026-04-29T10:39:56.133Z [INFO] 👤 Patient Last Name: Chen
+2026-04-29T10:40:01.357Z [INFO] ✅ Patient section opened
+2026-04-29T10:40:02.473Z [INFO] 📝 Filling first name: "Jerry"
+2026-04-29T10:40:03.108Z [INFO] ✅ First name entered successfully
+2026-04-29T10:40:03.164Z [INFO] ✅ First name verification successful: "Jerry"
+2026-04-29T10:40:03.169Z [INFO] 📝 Filling last name: "Chen"
+2026-04-29T10:40:03.706Z [INFO] ✅ Last name entered successfully
+2026-04-29T10:40:03.745Z [INFO] ✅ Last name verification successful: "Chen"
+2026-04-29T10:40:03.876Z [INFO] 🔘 Clicked gender dropdown
+2026-04-29T10:40:04.161Z [INFO] ✅ Selected gender: 1 - Male (including trans man)
+2026-04-29T10:40:04.167Z [INFO] 🎉 Patient details handling completed successfully
+2026-04-29T10:40:04.170Z [INFO] 💊 Handling medications section...
+2026-04-29T10:40:04.173Z [INFO] 💊 Starting medications handling...
+2026-04-29T10:40:04.262Z [INFO] 📍 Scrolled to Medication section
+2026-04-29T10:40:04.407Z [INFO] ✅ Medication section opened
+2026-04-29T10:40:04.642Z [INFO] 🔘 Clicked Add medication button
+2026-04-29T10:40:04.646Z [INFO] 🔍 Searching for "abac"...
+2026-04-29T10:40:05.214Z [INFO] ✅ Search text entered
+2026-04-29T10:40:05.865Z [INFO] ✅ Selected Abacavir from search results
+2026-04-29T10:40:06.066Z [INFO] ✅ First medication "Abacavir" added successfully
+2026-04-29T10:40:08.467Z [INFO] 🔘 Clicked Add another medication button
+2026-04-29T10:40:08.484Z [INFO] 🔍 Searching for "Parac"...
+2026-04-29T10:40:09.194Z [INFO] ✅ Search text entered
+2026-04-29T10:40:10.173Z [INFO] ✅ Selected Paracetamol from search results
+2026-04-29T10:40:10.332Z [INFO] ✅ Second medication "Paracetamol" added successfully
+2026-04-29T10:40:12.380Z [INFO] 🧪 Testing duplicate medication validation...
+2026-04-29T10:40:12.545Z [INFO] 🔍 Attempting to add duplicate "abac"...
+2026-04-29T10:40:14.050Z [INFO] ✅ Medication already exists validation message is displayed.
+2026-04-29T10:40:14.112Z [INFO] 📝 Validation message: "This Medication already exists."
+2026-04-29T10:40:14.115Z [INFO] ✅ Medication validation assertion passed
+2026-04-29T10:40:14.117Z [INFO] 🔍 Looking for medication popup cross icon to close validation message...
+2026-04-29T10:40:14.316Z [INFO] ✅ Closed medication validation popup
+2026-04-29T10:40:15.378Z [INFO] 🗑️ Testing medication deletion...
+2026-04-29T10:40:17.610Z [INFO] ✅ Confirmed medication deletion
+2026-04-29T10:40:18.669Z [INFO] 🎉 Medications handling completed successfully
+2026-04-29T10:40:18.677Z [INFO] 🔗 Handling link enquiries section...
+2026-04-29T10:40:18.683Z [INFO] 🔗 Starting link enquiries handling...
+2026-04-29T10:40:18.687Z [INFO] 🔍 Link Enquiry Title: MiDBOnline
+2026-04-29T10:40:18.692Z [INFO] 🔢 Link Enquiry Number: 62
+2026-04-29T10:40:18.696Z [INFO] ❓ Enquiry Question: What is your enquiry?
+2026-04-29T10:40:18.701Z [INFO] 📋 Linking enquiry by title...
+2026-04-29T10:40:18.860Z [INFO] ✅ Link Enquiry section opened
+2026-04-29T10:40:18.864Z [INFO] 🔍 Searching for title: "MiDBOnline"
+2026-04-29T10:40:20.185Z [INFO] ✅ Search text entered
+2026-04-29T10:40:21.181Z [INFO] ✅ Selected enquiry from search results
+2026-04-29T10:40:21.349Z [INFO] ✅ Enquiry linked by title successfully
+2026-04-29T10:40:22.402Z [INFO] 🔢 Linking enquiry by number...
+2026-04-29T10:40:22.884Z [INFO] ✅ Switched to search by number mode
+2026-04-29T10:40:22.890Z [INFO] 🔍 Searching for number: "62"
+2026-04-29T10:40:23.211Z [INFO] ✅ Search text entered
+2026-04-29T10:40:24.227Z [INFO] ✅ Selected enquiry by number
+2026-04-29T10:40:24.393Z [INFO] ✅ Enquiry linked by number successfully
+2026-04-29T10:40:25.442Z [INFO] ❓ Linking enquiry by question...
+2026-04-29T10:40:25.976Z [INFO] ✅ Switched to search by question mode
+2026-04-29T10:40:25.978Z [INFO] 🔍 Searching for question: "What is your enquiry?"
+2026-04-29T10:40:28.513Z [INFO] ✅ Search text entered
+2026-04-29T10:40:29.496Z [INFO] ✅ Selected enquiry by question
+2026-04-29T10:40:29.696Z [INFO] ✅ Enquiry linked by question successfully
+2026-04-29T10:40:30.747Z [INFO] 🧪 Testing duplicate link enquiry validation...
+2026-04-29T10:40:31.291Z [INFO] 🔍 Attempting to link duplicate enquiry...
+2026-04-29T10:40:33.832Z [INFO] ✅ Link Enquiry already linked validation message is displayed.
+2026-04-29T10:40:33.912Z [INFO] 📝 Validation message: "Selected enquiry is linked already."
+2026-04-29T10:40:33.915Z [INFO] ✅ Link enquiry validation assertion passed
+2026-04-29T10:40:33.918Z [INFO] 🔍 Looking for link enquiry popup cross icon to close validation message...
+2026-04-29T10:40:34.112Z [INFO] ✅ Closed link enquiry validation popup
+2026-04-29T10:40:35.183Z [INFO] 🗑️ Testing link enquiry deletion...
+2026-04-29T10:40:35.334Z [INFO] ✅ Confirmed link enquiry deletion
+2026-04-29T10:40:35.341Z [INFO] 🎉 Link enquiries handling completed successfully
+2026-04-29T10:40:35.346Z [INFO] 🎉 New enquiry creation process completed successfully!
+2026-04-29T10:40:38.670Z [INFO] 📎 Starting file attachment upload...
+2026-04-29T10:40:38.673Z [INFO] 📁 Using file: D:\BlueBerry\Coacs_Playwright\test-data\sample-attachment.pdf
+2026-04-29T10:40:40.711Z [INFO] ⏳ Waiting for loaders to disappear...
+2026-04-29T10:40:40.978Z [INFO] ✅ All loaders have disappeared
+2026-04-29T10:40:40.981Z [INFO] 🔄 Approach 1: Using specific attachment locators with file chooser...
+2026-04-29T10:40:42.216Z [INFO] ❌ Approach 1 failed: locator.waitFor: Error: strict mode violation: locator('div.card:has-text(\'Attachments\') button:has-text(\'Add\')') resolved to 3 elements:
+    1) <button pripple="" type="button" class="p-ripple p-element p-button p-component">…</button> aka getByLabel('Keywords').locator('button').filter({ hasText: 'Add' })
+    2) <button pripple="" type="button" class="p-ripple p-element p-button p-component">…</button> aka getByLabel('Core Categories').locator('button').filter({ hasText: 'Add' })
+    3) <button pripple="" type="button" class="p-ripple p-element p-button p-component">…</button> aka getByRole('button', { name: 'Add', exact: true })
+
+Call log:
+[2m  - waiting for locator('div.card:has-text(\'Attachments\') button:has-text(\'Add\')') to be visible[22m
+
+2026-04-29T10:40:42.222Z [INFO] 🔄 Approach 2: Direct file input interaction...
+2026-04-29T10:40:42.466Z [INFO] ✅ Approach 2 successful: File uploaded via input 0
+2026-04-29T10:40:44.557Z [INFO] ✅ Upload success verified
+2026-04-29T10:40:44.561Z [INFO] 🎉 File attachment upload completed!
+2026-04-29T10:40:56.298Z [INFO] Filling adverse event description...
+2026-04-29T10:40:58.347Z [INFO] Strategy 1: Trying frameLocator with ID
+2026-04-29T10:40:58.561Z [INFO] ✓ Strategy 1 succeeded
+2026-04-29T10:41:01.103Z [INFO] ✓ Inserted user stamp
+2026-04-29T10:41:11.009Z [INFO] Trying Strategy 1: Exact text match
+2026-04-29T10:41:11.270Z [INFO] Strategy 1 succeeded
+2026-04-29T10:41:11.740Z [INFO] Selected outcome value: Not recovered / not resolved
+2026-04-29T10:41:11.746Z [INFO] Selecting date with day: 1
+2026-04-29T10:41:12.741Z [INFO] Selecting date with day: 30
+2026-04-29T10:41:18.839Z [INFO] Attempting to select Action Taken dropdown
+2026-04-29T10:41:21.762Z [INFO] Trying Strategy 1: Exact text match for Dose Increased
+2026-04-29T10:41:21.986Z [INFO] Strategy 1 succeeded
+2026-04-29T10:41:22.503Z [INFO] Selected action taken value: Dose Increased
+2026-04-29T10:41:22.506Z [INFO] Selecting date with day: 1
+2026-04-29T10:41:23.571Z [INFO] Selecting date with day: 30
+2026-04-29T10:41:26.370Z [INFO] 🔄 Starting Presc. for field selection...
+2026-04-29T10:41:26.445Z [INFO] ✓ Multiselect element is visible
+2026-04-29T10:41:26.452Z [INFO] Strategy 1: Clicking multiselect element
+2026-04-29T10:41:27.832Z [INFO] ✓ Strategy 1 succeeded - panel opened
+2026-04-29T10:41:27.835Z [INFO] ✓ Multiselect panel is open
+2026-04-29T10:41:28.004Z [INFO] ✓ Entered text: Abdominal lymphadenopathy
+2026-04-29T10:41:29.068Z [INFO] Strategy 1: Trying checkbox with contains()
+2026-04-29T10:41:32.075Z [INFO] Strategy 1 failed, trying Strategy 2
+2026-04-29T10:41:32.079Z [INFO] Strategy 2: Trying list item with contains()
+2026-04-29T10:41:32.176Z [INFO] Strategy 2 failed, trying Strategy 3
+2026-04-29T10:41:32.181Z [INFO] Strategy 3: Trying filter with hasText
+2026-04-29T10:41:32.400Z [INFO] ✓ Strategy 3: Selected option via filter hasText
+2026-04-29T10:41:34.060Z [INFO] ✓ Clicked on Dosage field to close multiselect
+2026-04-29T10:41:34.687Z [INFO] ✅ Presc. for selection completed successfully
+2026-04-29T10:41:34.793Z [INFO] Selecting date with day: 30
+2026-04-29T10:41:37.137Z [INFO] Starting Regulatory Authority handling...
+2026-04-29T10:41:37.141Z [INFO] Step 1: Clicking Regulatory authority
+2026-04-29T10:41:38.490Z [INFO] Step 2: Selecting ADR Submission Radio
+2026-04-29T10:41:38.675Z [INFO] ✓ ADR Submission Radio clicked
+2026-04-29T10:41:39.749Z [INFO] Step 3: Clicking View the ADR Report button
+2026-04-29T10:41:39.952Z [INFO] ✓ View Report button clicked
+2026-04-29T10:41:46.894Z [INFO] Step 4: Looking for "No fields missing" message
+2026-04-29T10:41:48.401Z [INFO] ✓ "No fields missing" message is visible
+2026-04-29T10:41:49.566Z [INFO] Step 5: Clicking Submitted radio button
+2026-04-29T10:41:49.836Z [INFO] ✓ Submitted radio button clicked using provided locator
+2026-04-29T10:41:49.851Z [INFO] ✅ Report confirmation completed successfully
+2026-04-29T10:41:53.455Z [INFO] ADRCompletionTabPage initialized successfully
+2026-04-29T10:41:53.459Z [INFO] Base URL: https://coacs-midatabank-test-windows.bbsystemstest.com/account/login
+2026-04-29T10:41:53.462Z [INFO] 🚀 Starting ADR enquiry completion process...
+2026-04-29T10:41:53.466Z [INFO] 📋 Navigating to Completion Tab...
+2026-04-29T10:41:53.717Z [INFO] ✅ Completion Tab clicked successfully
+2026-04-29T10:41:53.723Z [INFO] ⏳ Waiting for completion origin element to be visible...
+2026-04-29T10:41:53.803Z [INFO] ✅ Completion tab loaded successfully
+2026-04-29T10:41:53.810Z [INFO] 🎯 Starting origin selection...
+2026-04-29T10:41:53.813Z [INFO] 🔘 Clicking completion origin dropdown...
+2026-04-29T10:41:54.027Z [INFO] ✅ Origin dropdown opened successfully
+2026-04-29T10:41:54.030Z [INFO] 📝 Selecting origin option...
+2026-04-29T10:41:54.352Z [INFO] ✅ Origin selected successfully
+2026-04-29T10:41:54.363Z [INFO] ⚠️ Starting near miss selection...
+2026-04-29T10:41:54.368Z [INFO] 🔘 Clicking completion near miss dropdown...
+2026-04-29T10:41:54.591Z [INFO] ✅ Near miss dropdown opened successfully
+2026-04-29T10:41:54.598Z [INFO] 📝 Selecting near miss option...
+2026-04-29T10:41:54.817Z [INFO] ✅ Near miss selected successfully
+2026-04-29T10:41:54.826Z [INFO] 📊 Starting impact category selection...
+2026-04-29T10:41:54.830Z [INFO] 🔘 Clicking completion impact category dropdown...
+2026-04-29T10:41:55.037Z [INFO] ✅ Impact category dropdown opened successfully
+2026-04-29T10:41:55.041Z [INFO] 📝 Selecting impact category option...
+2026-04-29T10:41:55.576Z [INFO] ✅ Impact category selected successfully
+2026-04-29T10:41:55.596Z [INFO] 🔒 Setting patient and enquirer anonymity checkbox...
+2026-04-29T10:41:55.608Z [INFO] 🔍 Trying checkbox approach 1: //p-checkbox[@label='Confirm Patient and Enquirer Anonymity']//input[@type='checkbox']
+2026-04-29T10:42:00.677Z [WARN] ❌ Approach 1 failed: locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+[2m  - waiting for locator('//p-checkbox[@label=\'Confirm Patient and Enquirer Anonymity\']//input[@type=\'checkbox\']') to be visible[22m
+[2m    14 × locator resolved to hidden <input type="checkbox" value="undefined" aria-checked="false"/>[22m
+
+2026-04-29T10:42:00.682Z [INFO] 🔍 Trying checkbox approach 2: //p-checkbox[@label='Confirm Patient and Enquirer Anonymity']
+2026-04-29T10:42:00.750Z [INFO] 🔘 Clicking anonymity checkbox...
+2026-04-29T10:42:00.996Z [INFO] ✅ Anonymity checkbox clicked successfully
+2026-04-29T10:42:01.000Z [INFO] ⏳ Waiting for anonymity setting to be processed...
+2026-04-29T10:42:03.204Z [INFO] 📋 New checkbox state: Checked
+2026-04-29T10:42:03.208Z [INFO] ✅ Checkbox state changed successfully
+2026-04-29T10:42:03.211Z [INFO] ✅ Patient and enquirer anonymity checkbox set successfully
+2026-04-29T10:42:03.214Z [INFO] ✅ Starting enquiry completion process...
+2026-04-29T10:42:03.216Z [INFO] 🔘 Attempting to mark enquiry as complete...
+2026-04-29T10:42:03.219Z [INFO] 🔍 Trying Mark Complete with Checkbox Box: undefined
+2026-04-29T10:42:03.224Z [WARN] ❌ Checkbox Box failed: locator.waitFor: selector: expected string, got undefined
+2026-04-29T10:42:03.227Z [INFO] 🔍 Trying Mark Complete with Input Element: //label[normalize-space()='Mark Enquiry as Complete']/preceding-sibling::div
+2026-04-29T10:42:03.527Z [INFO] ✅ Mark Complete clicked using Input Element
+2026-04-29T10:42:03.531Z [INFO] 🧪 Clicking Share Enquiry checkbox...
+2026-04-29T10:42:03.777Z [INFO] ✅ Share Enquiry checkbox clicked
+2026-04-29T10:42:03.780Z [INFO] ⏳ Waiting for processing...
+2026-04-29T10:42:05.835Z [INFO] 🔘 Clicking confirmation message...
+2026-04-29T10:42:06.014Z [INFO] 💾 Clicking save button...
+2026-04-29T10:42:06.330Z [INFO] 🧪 Starting completion success verification...
+2026-04-29T10:42:06.337Z [INFO] 📝 Expected success message: "Enquiry Completed"
+2026-04-29T10:42:06.341Z [INFO] 👀 Waiting for toast message with multiple selectors...
+2026-04-29T10:42:06.345Z [INFO] 🔍 Trying toast selector 1: .p-toast-detail
+2026-04-29T10:42:07.512Z [INFO] ✅ Found toast with selector: .p-toast-detail
+2026-04-29T10:42:07.562Z [INFO] 📋 Message from selector ".p-toast-detail": "Enquiry Completed"
+2026-04-29T10:42:07.567Z [INFO] 📋 Final verification - Expected: "Enquiry Completed", Got: "Enquiry Completed"
+2026-04-29T10:42:07.571Z [INFO] ✅ Enquiry completion success - Success message verification passed!
+2026-04-29T10:42:07.573Z [INFO] 🎉 ADR enquiry completion process finished successfully!
+2026-04-29T10:42:08.344Z [INFO] EnquiryListPage initialized successfully
+2026-04-29T10:42:08.347Z [INFO] 🚀 Starting navigation to enquiry list...
+2026-04-29T10:42:08.351Z [INFO] 🔍 Searching for enquiry with title: "MiDB Title_dlisn9jr"
+2026-04-29T10:42:08.354Z [INFO] 🏠 Clicking Dashboard Module...
+2026-04-29T10:42:08.543Z [INFO] ✅ Dashboard Module clicked successfully
+2026-04-29T10:42:10.635Z [INFO] 📋 Clicking Module Enquiries...
+2026-04-29T10:42:10.872Z [INFO] ✅ Module Enquiries clicked successfully
+2026-04-29T10:42:11.107Z [INFO] ✅ Clicking Enquiry Completed section...
+2026-04-29T10:42:11.311Z [INFO] ⚠️ Unable to click Enquiry Completed section, continuing with global search fallback
+2026-04-29T10:42:11.551Z [INFO] 🔍 Filling global search input with title: "MiDB Title_dlisn9jr"
+2026-04-29T10:42:11.693Z [INFO] ✅ Search input filled successfully
+2026-04-29T10:42:11.765Z [INFO] ✅ Search input verification successful: "MiDB Title_dlisn9jr"
+2026-04-29T10:42:11.813Z [INFO] 🔘 Clicking search button...
+2026-04-29T10:42:11.940Z [INFO] ✅ Search button clicked successfully
+2026-04-29T10:42:13.987Z [INFO] 🔘 Clicking Completed filter tab after search...
+2026-04-29T10:42:14.231Z [INFO] ✅ Completed filter tab clicked successfully
+2026-04-29T10:42:14.484Z [INFO] 🧪 Starting status verification...
+2026-04-29T10:42:14.489Z [INFO] 🔍 Looking for enquiry "MiDB Title_dlisn9jr" with "Completed" status...
+2026-04-29T10:42:14.570Z [INFO] ℹ️ Enquiry row not visible yet, refreshing search...
+2026-04-29T10:42:16.730Z [INFO] ✅ Status element is visible
+2026-04-29T10:42:16.734Z [INFO] 📝 Verifying status text content...
+2026-04-29T10:42:16.768Z [INFO] 📋 Actual status text found: "Completed"
+2026-04-29T10:42:16.772Z [INFO] 📋 Expected status text: "Completed"
+2026-04-29T10:42:16.820Z [INFO] ✅ Status text verification successful - enquiry is marked as "Completed"
+2026-04-29T10:42:16.824Z [INFO] 🎉 Navigation to enquiry list completed successfully for title: "MiDB Title_dlisn9jr"
+2026-04-29T10:42:17.053Z [INFO] LoginPage initialized with baseURL: https://coacs-midatabank-test-windows.bbsystemstest.com/account/login
+2026-04-29T10:42:17.058Z [INFO] Clicking on Profile icon
+2026-04-29T10:42:26.407Z [INFO] Clicking on Logout button
+2026-04-29T10:42:26.610Z [INFO] ✅ Logout completed successfully
+2026-04-29T10:42:26.857Z [INFO] ✅ Logout verified successfully
+2026-04-29T10:42:55.962Z [INFO] ✅ Browser closed successfully after logout

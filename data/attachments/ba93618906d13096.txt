@@ -1,0 +1,6 @@
+2026-04-29T10:42:00.677Z [WARN ] ❌ Approach 1 failed: locator.waitFor: Timeout 5000ms exceeded.
+Call log:
+  - waiting for locator('//p-checkbox[@label=\'Confirm Patient and Enquirer Anonymity\']//input[@type=\'checkbox\']') to be visible
+    14 × locator resolved to hidden <input type="checkbox" value="undefined" aria-checked="false"/>
+
+2026-04-29T10:42:03.224Z [WARN ] ❌ Checkbox Box failed: locator.waitFor: selector: expected string, got undefined
